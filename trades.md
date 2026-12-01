@@ -1,8 +1,7 @@
 |       | 0    | 1    | 2    | 3    | 4    |
 |:------|:-----|:-----|:-----|:-----|:-----|
-| 25-03 | APP  | GILD | MSTR | PLTR | TMUS |
-| 25-04 | APP  | GILD | MSTR | PLTR | TMUS |
-| 25-05 | APP  | MSTR | PLTR |      |      |
+| 25-04 |      |      |      |      |      |
+| 25-05 |      |      |      |      |      |
 | 25-06 | APP  | AVGO | AXON | MSTR | PLTR |
 | 25-07 | APP  | AXON | DASH | MSTR | PLTR |
 | 25-08 | AMD  | APP  | AXON | DASH | PLTR |
@@ -22,3 +21,4 @@
 | 26-10 | LITE | MU   | SNDK | STX  |      |
 | 26-11 | LITE | MU   | SNDK |      |      |
 | 26-12 | MU   |      |      |      |      |
+| 27-01 | MU   |      |      |      |      |
